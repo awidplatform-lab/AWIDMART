@@ -47,22 +47,33 @@
 <body class="bg-gray-50 text-gray-800">
 
     <!-- Header & Hero Section -->
-    <!-- FIX: Restored the original Imgur background image as requested -->
     <header id="hero" class="relative min-h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center text-white" style="background-image: url('https://i.imgur.com/e29NwAr.png');">
         <div class="absolute inset-0 bg-black/60"></div>
-        <div class="relative z-10 text-center p-8">
-            <h1 class="text-5xl md:text-7xl font-extrabold tracking-wider">AWID.MART</h1>
-            <p class="mt-4 text-xl md:text-2xl font-medium">وسيط بينك وبين أسواق الدار البيضاء</p>
-            <p class="mt-2 max-w-2xl mx-auto text-gray-200">
+        <div class="relative z-10 text-center p-4 md:p-8">
+            <h1 class="text-4xl md:text-7xl font-extrabold tracking-wider">AWID.MART</h1>
+            <p class="mt-4 text-lg md:text-2xl font-medium">وسيط بينك وبين أسواق الدار البيضاء</p>
+            <p class="mt-2 max-w-2xl mx-auto text-gray-200 text-sm md:text-base">
             اطلب السلعة التي تريد من أي مكان، ونذهب لجلبها لك من درب عمر .كراج علال. القريعة . درب غلف .... بأفضل ثمن.
             </p>
-            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#contact" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-bold transition-colors duration-300">
-                    اطلب الآن
-                </a>
-                <a href="#video" class="px-8 py-3 bg-gray-700/50 hover:bg-gray-700/80 rounded-lg font-bold transition-colors duration-300 backdrop-blur-sm flex items-center justify-center gap-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                    شاهد الفيديو
+            
+            <!-- Action Buttons: WhatsApp & Telegram at the top -->
+            <div class="mt-8 flex flex-col items-center gap-3">
+                <div class="flex flex-col sm:flex-row gap-3 w-full justify-center">
+                    <!-- WhatsApp Button -->
+                    <a href="https://wa.me/212723703082?text=السلام%20عليكم،%20أريد%20الاستفسار%20بخصوص%20خدمة%20AWID.MART" target="_blank" class="px-6 py-3 bg-green-500 hover:bg-green-600 rounded-lg font-bold transition-colors duration-300 flex items-center justify-center gap-2 w-full sm:w-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.886-.001 2.269.655 4.357 1.846 6.097l-1.545 5.645zm-1.566-6.848c-.08-.129-.24-.208-.396-.208-.162 0-.325.08-.41.223-.284.444-.436.963-.436 1.577 0 1.258.91 2.325 1.011 2.472.102.148.25.335 1.012 1.138 1.458 1.522 2.923 2.529 4.887 3.419.64.288 1.168.455 1.666.572.624.143 1.22.122 1.769-.04 1.06-.32 1.848-1.455 2.11-2.813.262-1.358.262-2.719 0-4.077-.253-1.298-1.002-2.356-1.99-2.888-1.281-.685-2.73-.59-3.832.33-1.101.92-1.32 2.223-1.213 3.434.043.493.043.984-.025 1.464-.131 1.168-1.125 2.11-2.253 2.11-.176 0-.352-.023-.523-.071l-.011-.003z"/></svg>
+                        اطلب عبر واتساب
+                    </a>
+                    <!-- Telegram Button -->
+                    <a href="https://t.me/AWIDMART" target="_blank" class="px-6 py-3 bg-sky-500 hover:bg-sky-600 rounded-lg font-bold transition-colors duration-300 flex items-center justify-center gap-2 w-full sm:w-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23-7.68-6.92c-.42-.38-.12-1.02.43-1.15l13.03-2.53c.62-.12 1.18.53.93 1.12l-4.03 13.07c-.24.78-1.05.93-1.4.23l-2.07-4.14-3.53 3.35c-.42.4-1.05.1-1.02-.44z"/></svg>
+                        شوف تجارب الناس (Group)
+                    </a>
+                </div>
+                <!-- Video Link -->
+                <a href="#video" class="mt-2 text-sm text-gray-300 hover:text-white underline flex items-center gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    أو شاهد الفيديو التوضيحي
                 </a>
             </div>
         </div>
@@ -78,21 +89,21 @@
                     <div class="overflow-hidden rounded-lg shadow-xl bg-gray-200">
                         <!-- Slides Track: Flex ensures horizontal layout. -->
                         <div id="slider-track" class="flex transition-transform duration-500 ease-in-out w-full">
-                            <!-- FIX: Using h-64 (mobile) and h-96 (desktop) to ensure ALL slides are exactly the same height. object-cover prevents distortion. -->
-                            <div class="slider-item min-w-full flex-shrink-0 relative">
-                                <img src="https://i.pinimg.com/736x/d1/2f/03/d12f039d709e90754a6b0dd0bb50cf44.jpg" alt="أثاث صالون" class="w-full h-64 md:h-96 object-cover">
+                            <!-- FIX: Added 'min-w-full' to enforce strict single slide visibility on mobile -->
+                            <div class="slider-item min-w-full relative" style="flex: 0 0 100%;">
+                                <img src="https://i.pinimg.com/736x/d1/2f/03/d12f039d709e90754a6b0dd0bb50cf44.jpg" alt="أثاث صالون" class="w-full h-64 md:h-96 object-cover block">
                             </div>
-                            <div class="slider-item min-w-full flex-shrink-0 relative">
-                                <img src="https://static.hellooha.com/uploads/thumbs/articles/big/ltiridbxsgn42_article.jpg" alt="ملابس" class="w-full h-64 md:h-96 object-cover">
+                            <div class="slider-item min-w-full relative" style="flex: 0 0 100%;">
+                                <img src="https://static.hellooha.com/uploads/thumbs/articles/big/ltiridbxsgn42_article.jpg" alt="ملابس" class="w-full h-64 md:h-96 object-cover block">
                             </div>
-                            <div class="slider-item min-w-full flex-shrink-0 relative">
-                                <img src="https://www.ixina.fr/fileadmin/_processed_/f/c/csm_SMF03CREU_L102_d82cbf91f9.jpeg" alt="مطبخ" class="w-full h-64 md:h-96 object-cover">
+                            <div class="slider-item min-w-full relative" style="flex: 0 0 100%;">
+                                <img src="https://www.ixina.fr/fileadmin/_processed_/f/c/csm_SMF03CREU_L102_d82cbf91f9.jpeg" alt="مطبخ" class="w-full h-64 md:h-96 object-cover block">
                             </div>
-                            <div class="slider-item min-w-full flex-shrink-0 relative">
-                                <img src="https://img.freepik.com/photos-premium/appareil-electromenager-rubans-reductions-interieur_252025-682.jpg" alt="أجهزة منزلية" class="w-full h-64 md:h-96 object-cover">
+                            <div class="slider-item min-w-full relative" style="flex: 0 0 100%;">
+                                <img src="https://img.freepik.com/photos-premium/appareil-electromenager-rubans-reductions-interieur_252025-682.jpg" alt="أجهزة منزلية" class="w-full h-64 md:h-96 object-cover block">
                             </div>
-                            <div class="slider-item min-w-full flex-shrink-0 relative">
-                                <img src="https://png.pngtree.com/background/20230426/original/pngtree-cosmetic-and-cosmetic-products-are-in-front-of-a-mirror-picture-image_2490517.jpg" alt="مستحضرات تجميل" class="w-full h-64 md:h-96 object-cover">
+                            <div class="slider-item min-w-full relative" style="flex: 0 0 100%;">
+                                <img src="https://png.pngtree.com/background/20230426/original/pngtree-cosmetic-and-cosmetic-products-are-in-front-of-a-mirror-picture-image_2490517.jpg" alt="مستحضرات تجميل" class="w-full h-64 md:h-96 object-cover block">
                             </div>
                         </div>
                     </div>
@@ -114,11 +125,11 @@
             <div class="container mx-auto px-4">
                  <h2 class="text-3xl font-bold text-center mb-8">طريقة العمل بالتفصيل</h2>
                 
-                <!-- FIX: Replaced iframe with clickable Image Thumbnail to avoid Error 153 -->
-                <div class="max-w-4xl mx-auto relative group rounded-lg overflow-hidden shadow-2xl">
-                    <a href="https://www.youtube.com/watch?v=RTwKcfb9SsE" target="_blank" class="block relative w-full h-full">
-                        <!-- The requested image as placeholder -->
-                        <img src="https://i.imgur.com/e29NwAr.png" alt="شاهد الفيديو" class="w-full h-auto object-contain bg-black">
+                <!-- FIX: Added 'aspect-video' and 'bg-black' to enforce 16:9 ratio and fill any gaps with black -->
+                <div class="max-w-4xl mx-auto aspect-video relative group rounded-lg overflow-hidden shadow-2xl bg-black">
+                    <a href="https://www.youtube.com/watch?v=RTwKcfb9SsE" target="_blank" class="block w-full h-full relative">
+                        <!-- FIX: 'object-cover' + 'h-full' stretches image to fill the 16:9 box completely, removing gray bars -->
+                        <img src="https://i.imgur.com/e29NwAr.png" alt="شاهد الفيديو" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
                         
                         <!-- Overlay with Play Button -->
                         <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
@@ -136,41 +147,36 @@
         </section>
 
         <!-- Social Media Section -->
-        <section id="social-media" class="py-16">
-            <div class="container mx-auto px-4 text-center">
-                <h2 class="text-3xl font-bold mb-12">تابعونا على مواقع التواصل الاجتماعي</h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <section id="social-media" class="py-12 bg-gray-50">
+            <div class="container mx-auto px-2 md:px-4 text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8">تابعونا على مواقع التواصل</h2>
+                <!-- FIX: Grid-cols-3 ensures 3 items per row on all screens. Reduced gap and padding for mobile. -->
+                <div class="grid grid-cols-3 gap-3 md:gap-8 max-w-4xl mx-auto">
                     <!-- Facebook Card -->
-                    <a href="https://www.facebook.com/profile.php?id=61580914448794&locale=fr_FR" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-lg shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300 pb-6">
-                        <div class="w-full bg-gray-100 relative">
-                             <!-- FIX: Removed fixed height (h-64) and object-cover. Now using w-full h-auto to show the FULL image. -->
-                             <img src="https://i.imgur.com/17jyu0s.png" alt="Facebook Page" class="w-full h-auto">
+                    <a href="https://www.facebook.com/profile.php?id=61580914448794&locale=fr_FR" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-full relative">
+                             <img src="https://i.imgur.com/17jyu0s.png" alt="Facebook" class="w-full h-auto block">
                         </div>
-                        <div class="p-4 flex flex-col items-center justify-center gap-2">
-                            <h3 class="text-xl font-bold text-gray-800">Facebook</h3>
-                            <span class="text-blue-600 font-semibold">تابعنا الآن</span>
+                        <div class="p-2 flex flex-col items-center justify-center">
+                            <h3 class="text-xs md:text-xl font-bold text-gray-800">Facebook</h3>
                         </div>
                     </a>
                     <!-- Instagram Card -->
-                    <a href="https://www.instagram.com/awidmart/" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-lg shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300 pb-6">
-                        <div class="w-full bg-gray-100 relative">
-                            <!-- FIX: Removed fixed height (h-64) and object-cover. Now using w-full h-auto to show the FULL image. -->
-                            <img src="https://i.imgur.com/qG5VWLn.png" alt="Instagram Page" class="w-full h-auto">
+                    <a href="https://www.instagram.com/awidmart/" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-full relative">
+                            <img src="https://i.imgur.com/qG5VWLn.png" alt="Instagram" class="w-full h-auto block">
                         </div>
-                        <div class="p-4 flex flex-col items-center justify-center gap-2">
-                            <h3 class="text-xl font-bold text-gray-800">Instagram</h3>
-                            <span class="text-pink-600 font-semibold">شاهد الصور</span>
+                        <div class="p-2 flex flex-col items-center justify-center">
+                            <h3 class="text-xs md:text-xl font-bold text-gray-800">Instagram</h3>
                         </div>
                     </a>
                     <!-- TikTok Card -->
-                    <a href="https://www.tiktok.com/@awid.mart" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-lg shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300 pb-6">
-                        <div class="w-full bg-gray-100 relative">
-                             <!-- FIX: Removed fixed height (h-64) and object-cover. Now using w-full h-auto to show the FULL image. -->
-                            <img src="https://i.imgur.com/AdnxjKP.png" alt="TikTok Page" class="w-full h-auto">
+                    <a href="https://www.tiktok.com/@awid.mart" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-full relative">
+                            <img src="https://i.imgur.com/AdnxjKP.png" alt="TikTok" class="w-full h-auto block">
                         </div>
-                        <div class="p-4 flex flex-col items-center justify-center gap-2">
-                            <h3 class="text-xl font-bold text-gray-800">TikTok</h3>
-                            <span class="text-black font-semibold">شاهد الفيديوهات</span>
+                        <div class="p-2 flex flex-col items-center justify-center">
+                            <h3 class="text-xs md:text-xl font-bold text-gray-800">TikTok</h3>
                         </div>
                     </a>
                 </div>
